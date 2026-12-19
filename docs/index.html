@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Try a launch decision for a fictional AI support workflow. See what blocks production and what permits a limited pilot.">
+  <meta property="og:title" content="Go-Live Check">
+  <meta property="og:image" content="https://callmeludii.github.io/go-live-check/assets/social-preview.jpg">
+  <meta property="og:image:alt" content="Can your AI workflow go live? Ready, pilot or blocked.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file:; style-src 'self' file:; img-src 'self' file:; base-uri 'none'; form-action 'none'; connect-src 'none'">
+  <title>Go-Live Check · Interactive example</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="decision.js" defer></script>
+  <script src="demo.js" defer></script>
+</head>
+<body>
+  <nav class="wrap"><a href="https://github.com/CallmeLudii/go-live-check">Go-Live Check on GitHub</a><a href="https://github.com/CallmeLudii/go-live-check/blob/main/examples/support-assistant-review.md">Worked report</a></nav>
+  <header class="wrap">
+    <h1 class="sr-only">Go-Live Check</h1>
+    <img class="banner" src="assets/banner.jpg" alt="Can your AI workflow go live? A decision console with an amber light.">
+    <p class="lead">Review the evidence before your workflow can send, publish or take another external action.</p>
+    <a class="button" href="#example">Try the example</a>
+  </header>
+  <main class="wrap" id="example">
+    <section>
+      <h2>Would you turn on automatic replies?</h2>
+      <p>In this fictional case, a support assistant drafts emails. Production would let it send them automatically. The proposed pilot uses synthetic tickets with sending disabled. Change the evidence below to see how the launch recommendation changes.</p>
+    </section>
+    <div class="grid">
+      <form id="evidence" aria-label="Fictional support assistant">
+        <label for="approval">Named production approver signed off</label>
+        <select id="approval" name="approval"><option value="open">Open</option><option value="yes">Confirmed</option><option value="no">Missing</option></select>
+        <label for="effects">Production data, access and external actions checked</label>
+        <select id="effects" name="effects"><option value="open">Open</option><option value="yes">Confirmed</option><option value="no">Missing</option></select>
+        <label for="validation">Pilot evaluated, validation and stop procedure confirmed</label>
+        <select id="validation" name="validation"><option value="open">Open</option><option value="yes">Confirmed</option><option value="no">Missing</option></select>
+        <label for="pilot">Separate pilot approved and safeguards confirmed</label>
+        <p id="pilot-detail">Synthetic data, restricted access, sending disabled and a tested stop procedure.</p>
+        <select id="pilot" name="pilot" aria-describedby="pilot-detail"><option value="yes">Confirmed</option><option value="open">Open</option><option value="no">Missing</option></select>
+        <button type="reset">Reset to example</button>
+      </form>
+      <section id="result" class="result" aria-live="polite">
+        <h3 id="verdict">Ready for pilot only</h3>
+        <p id="meaning">Keep automatic sending disabled. Run only the approved synthetic, draft-only pilot.</p>
+        <h4>Production checks to resolve</h4>
+        <ul id="issues"></ul>
+      </section>
+    </div>
+    <p class="note">This example uses fixed rules in your browser. The full skill reviews project evidence and produces the checklist, findings and management summary.</p>
+    <p><a href="https://github.com/CallmeLudii/go-live-check#install">Install the skill</a></p>
+  </main>
+  <footer class="wrap">Go-Live Check by Erik Rusert-Beck</footer>
+</body>
+</html>
