@@ -4,7 +4,7 @@
 
 **A read-only review skill for AI agents, n8n workflows and automations.** Turn a workflow, a README or a project brief into a launch recommendation with evidence, blockers and a management summary.
 
-[Try the interactive example](https://callmeludii.github.io/go-live-check/) · [Read a sample report](examples/support-assistant-review.md) · [Install the skill](#install) · [Download the social card](docs/assets/social-preview.jpg)
+[Try the interactive example](https://callmeludii.github.io/go-live-check/) · [Read a sample report](examples/support-assistant-review.md) · [Install the skill](#install) · [Download the social card](docs/assets/social-preview.jpg) · [MIT](LICENSE)
 
 ## What you get
 
