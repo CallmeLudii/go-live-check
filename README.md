@@ -58,3 +58,7 @@ Read the [checklist](references/checklist.md), [report template](templates/repor
 A prior author-run evaluation used three synthetic projects with planted gaps. In nine sequential review runs, the skill found **59 of 60 expected gap observations** and produced the expected non-ready-for-production outcome **9 of 9 times**. One separate parallel review found **8 of 8 expected gaps** on a single case. These results refer to the author's earlier test set and review wording. They do not measure performance on real projects. The published sample is a worked illustration of the current decision rules.
 
 If you try it, feedback on one missed blocker or one unclear item is welcome through [GitHub Issues](https://github.com/CallmeLudii/go-live-check/issues). Use a synthetic or redacted example.
+
+## License
+
+The original skill, source code, examples and documentation are available under the [MIT License](LICENSE). Logos, promotional artwork and third-party material are outside this grant and retain their applicable terms.
